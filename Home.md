@@ -1,5 +1,3 @@
-# Welcome to the stressapptest wiki!
-
 ## Objective ##
 
 Stressful Application Test (or stressapptest) tries to maximize randomized traffic to memory from processor and I/O, with the intent of creating a realistic high load situation
